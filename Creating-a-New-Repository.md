@@ -1,5 +1,6 @@
 #GitHub New Repository Best Practices
 _Following these steps will always set up your repository correctly. There are other ways of doing it, but I've found this to be the easiest_
+
 1. Create New Repository
 2. Add .gitignore => Unity (dropdown menu on bottom left)
 3. Clone in SourceTree using “HTTPS clone URL”  
