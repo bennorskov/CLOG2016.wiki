@@ -25,7 +25,7 @@ Open-Source models. That means you can use them in games and stuff.
 
 ##Game Design Theory and Techniques
 ###[Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
-A video outlining some of the ideas to make games feel better. (Submitted by Andre)
+A video outlining some of the ideas to make games feel better. 
 
 ###[Game Feel by Steve Swink](http://www.game-feel.com/)
 A book that you have free access to through the New School Library site. You should definitely read up a bit on this. 
