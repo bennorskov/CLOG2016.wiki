@@ -8,7 +8,8 @@ _clone url is on the repo’s homepage on the right side_
 4. Open SourceTree
 5. Click File => Clone/New  
 _Clone from URL_
-4. Choose a local folder for your repo
-5. Save your Unity Files in that folder
-6. Stage and Commit Local files using SourceTree
-7. Push to GitHub by using "Push" button in SourceTree
+6. Choose a local folder for your repo
+7. Save your Unity Files in that folder
+8. Stage and Commit Local files using SourceTree
+9. Push to GitHub by using "Push" button in SourceTree
+10. Check Repository online to make sure the push went through. 
