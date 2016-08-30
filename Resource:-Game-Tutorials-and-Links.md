@@ -16,6 +16,10 @@ Sound effects generator for boops and blips.
 ###[Free Sound](http://freesound.org/)
 Great resource for finding cool free sound resources. 
 
+##Animation and Modeling
+###[Sketch Fab](https://sketchfab.com)
+Open-Source models. That means you can use them in games and stuff. 
+
 ##Other Game Resources
 ###Game Design Theory and Techniques
 [Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
