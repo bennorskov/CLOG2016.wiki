@@ -13,6 +13,9 @@ Free sound editor. Quite powerful, mac or PC.
 ###[Chiptone](http://sfbgames.com/chiptone/)
 Sound effects generator for boops and blips.
 
+###[SFXR](http://www.superflashbros.net/as3sfxr/)
+Another sound effects generator for boobs and blips
+
 ###[Free Sound](http://freesound.org/)
 Great resource for finding cool free sound resources. 
 
@@ -20,29 +23,22 @@ Great resource for finding cool free sound resources.
 ###[Sketch Fab](https://sketchfab.com)
 Open-Source models. That means you can use them in games and stuff. 
 
-##Other Game Resources
-###Game Design Theory and Techniques
-[Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
-
+##Game Design Theory and Techniques
+###[Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
 A video outlining some of the ideas to make games feel better. (Submitted by Andre)
 
-[Game Feel by Steve Swink](http://www.game-feel.com/)
-
+###[Game Feel by Steve Swink](http://www.game-feel.com/)
 A book that you have free access to through the New School Library site. You should definitely read up a bit on this. 
 
-###Game News Sites
-[Killscreen](http://killscreendaily.com/)
-
+##Game News Sites
+###[Killscreen](http://killscreendaily.com/)
 It's like the New Yorker of video games. They also have events here in NYC. Expect to find the strangest games here. 
 
-[Kotaku](http://kotaku.com/)
-
+###[Kotaku](http://kotaku.com/)
 Classic Blog with a fair amount of Indie Game coverage.
 
-[First Person Scholar](http://www.firstpersonscholar.com/)
-
+###[First Person Scholar](http://www.firstpersonscholar.com/)
 This is a semi-academic online journal. If you look closely, you may find articles by people you know. 
 
-[Rock Paper Shotgun](https://www.rockpapershotgun.com)
-
+###[Rock Paper Shotgun](https://www.rockpapershotgun.com)
 Another big gaming news blog with an emphasis on indie games
