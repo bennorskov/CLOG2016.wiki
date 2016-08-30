@@ -42,3 +42,7 @@ Classic Blog with a fair amount of Indie Game coverage.
 [First Person Scholar](http://www.firstpersonscholar.com/)
 
 This is a semi-academic online journal. If you look closely, you may find articles by people you know. 
+
+[Rock Paper Shotgun](https://www.rockpapershotgun.com)
+
+Another big gaming news blog with an emphasis on indie games
