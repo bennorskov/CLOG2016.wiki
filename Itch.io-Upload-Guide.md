@@ -1,3 +1,5 @@
+Before you start: compress your html file with supporting folders. (If you exported from Unity into a fresh folder, compress that folder, otherwise you'll have to pick and choose)
+
 1. Goto your dashboard on itch.io
 2. Click new project
 3. Option: Kind of Project: HTML (not Unity!)
