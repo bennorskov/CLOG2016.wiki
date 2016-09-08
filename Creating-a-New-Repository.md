@@ -7,8 +7,7 @@ _Following these steps will always set up your repository correctly. There are o
 _clone url is on the repo’s homepage on the right side_
 4. Open SourceTree
 5. Click File => Clone/New 
-_Clone from URL_
-_On Windows, there's a button on the top left_
+_Clone from URL_ _On Windows, there's a button on the top left_
 6. Choose a local folder for your repo
 7. Save your Unity Files in that folder
 8. Stage and Commit Local files using SourceTree
