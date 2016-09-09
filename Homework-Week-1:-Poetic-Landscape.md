@@ -1,3 +1,8 @@
 ###A project to express an idea or feeling through a poetic landscape.
 
 Edit this and place a link to your project below!
+
+Jose Deschamps All Links
+* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io
+* itch.io - https://jd-beard.itch.io/
+* Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/
