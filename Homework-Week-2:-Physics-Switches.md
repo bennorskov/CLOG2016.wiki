@@ -7,3 +7,8 @@ Jose Deschamps All Links
 * GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io
 * itch.io - https://jd-beard.itch.io/
 * Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/
+
+Kimberly Pena All Links
+* Github - https://github.com/Kimxpe/Homework-for-CLOG/tree/master/CLOGS%20WORK
+* itch.io - https://kimberlypena.itch.io/week02physicsswitch
+Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/12/physics-switches-unity-week02-thursday/
