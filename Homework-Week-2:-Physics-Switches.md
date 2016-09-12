@@ -11,4 +11,4 @@ Jose Deschamps All Links
 Kimberly Pena All Links
 * Github - https://github.com/Kimxpe/Homework-for-CLOG/tree/master/CLOGS%20WORK
 * itch.io - https://kimberlypena.itch.io/week02physicsswitch
-Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/12/physics-switches-unity-week02-thursday/
+* Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/12/physics-switches-unity-week02-thursday/
