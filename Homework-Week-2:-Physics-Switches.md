@@ -42,3 +42,8 @@ Wilson Diaz All Links
 * GitHub - https://github.com/wdantigua/week2.git
 * Itch.io - https://wdiantigua.itch.io/movement-switch
 * Learning Portfolio - http://portfolio.newschool.edu/wilsondiaz/2016/09/13/lab-week-3/
+
+Yingting Yang All Links
+* GitHub - https://github.com/yingtingyang/CLOG-WEEK-THREE
+* Itch.io - https://yingting.itch.io/clog-hw-week-three
+* Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/13/clog-week-three-hw/
