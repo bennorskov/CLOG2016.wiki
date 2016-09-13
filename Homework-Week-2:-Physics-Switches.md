@@ -37,3 +37,8 @@ Rohil Aniruth All Links
 * GitHub - https://github.com/RohilAniruth/HomeworkEtcWeek2
 * Itch.io - https://anirr579.itch.io/where-did-all-my-friends-go
 * Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/09/13/game-lab-unity-week-2-physics-work/
+
+Wilson Diaz All Links
+* GitHub - https://github.com/wdantigua/week2.git
+* Itch.io - https://wdiantigua.itch.io/movement-switch
+* Learning Portfolio - http://portfolio.newschool.edu/wilsondiaz/2016/09/13/lab-week-3/
