@@ -10,3 +10,7 @@ Jose Deschamps All Links
 Macy Swenson
 * itch.io - https://macyswenson.itch.io/week-1-poetic-landscape-project
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/06/clog-week-1-poetic-landscape/
+
+Tiffany Lee
+*itch.io - https://tiffanyvlee.itch.io/arctic-explorer
+*Learning Portfolio - https://portfolio.newschool.edu/tiffanylee/2016/09/11/poetic-landscape/
