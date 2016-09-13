@@ -52,3 +52,8 @@ Meric Onel All Links
 * GitHub - https://github.com/mericonel/Week3
 * Itch.io - https://mericonel.itch.io/bouncy-system
 * Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/09/13/bouncy-system-using-unitys-physics/
+
+Justin B. Kinard All Links
+* GitHub - https://github.com/thekinardist
+* Itch.io - http://www.kinardist-media.com/interactive-experiences/
+* Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/09/11/run-to-dashie/
