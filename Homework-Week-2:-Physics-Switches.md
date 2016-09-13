@@ -12,3 +12,8 @@ Kimberly Pena All Links
 * Github - https://github.com/Kimxpe/Homework-for-CLOG/tree/master/CLOGS%20WORK
 * itch.io - https://kimberlypena.itch.io/week02physicsswitch
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/12/physics-switches-unity-week02-thursday/
+
+Tiffany Lee All Links
+* Github - https://github.com/tiffanyvlee/Assignment_Week02/tree/master/Physics_Switches
+*itch.io - https://tiffanyvlee.itch.io/mr-gopher
+*Learning Portfolio - https://portfolio.newschool.edu/tiffanylee/2016/09/11/mr-gopher/
