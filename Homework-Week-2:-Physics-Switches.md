@@ -21,4 +21,4 @@ Tiffany Lee All Links
 Marlise Chu All Links
 * Github - https://github.com/marlisee/WeekTwo/tree/master/WeekTwo
 * itch.io - https://marlise.itch.io/weektwo-thursday
-* Learning Portfolio - https://portfolio.newschool.edu/tiffanylee/2016/09/11/mr-gopher/
+* Learning Portfolio - http://portfolio.newschool.edu/marlisee/2016/09/13/physics-machine/
