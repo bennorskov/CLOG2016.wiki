@@ -17,3 +17,8 @@ Tiffany Lee All Links
 * Github - https://github.com/tiffanyvlee/Assignment_Week02/tree/master/Physics_Switches
 * itch.io - https://tiffanyvlee.itch.io/mr-gopher
 * Learning Portfolio - https://portfolio.newschool.edu/tiffanylee/2016/09/11/mr-gopher/
+
+Marlise Chu All Links
+* Github - https://github.com/marlisee/WeekTwo/tree/master/WeekTwo
+* itch.io - https://marlise.itch.io/weektwo-thursday
+* Learning Portfolio - https://portfolio.newschool.edu/tiffanylee/2016/09/11/mr-gopher/
