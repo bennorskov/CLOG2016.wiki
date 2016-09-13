@@ -22,3 +22,8 @@ Marlise Chu All Links
 * Github - https://github.com/marlisee/WeekTwo/tree/master/WeekTwo
 * itch.io - https://marlise.itch.io/weektwo-thursday
 * Learning Portfolio - http://portfolio.newschool.edu/marlisee/2016/09/13/physics-machine/
+
+Conor Behrens All Links
+*GitHub - https://github.com/Cdbehrens96/Physics_project_interactive/
+*Itch.io - https://conorbehrens.itch.io/race-to-the-cake
+*Learning Portfolio - http://portfolio.newschool.edu/behrc454/2016/09/13/race-to-the-cake/
