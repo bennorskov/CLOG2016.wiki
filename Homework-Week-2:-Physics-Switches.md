@@ -27,3 +27,8 @@ Conor Behrens All Links
 * GitHub - https://github.com/Cdbehrens96/Physics_project_interactive/
 * Itch.io - https://conorbehrens.itch.io/race-to-the-cake
 * Learning Portfolio - http://portfolio.newschool.edu/behrc454/2016/09/13/race-to-the-cake/
+
+Macy Swenson All Links
+* GitHub - https://github.com/mbswenson/Week-2-Physics/tree/master/help%20physics
+* Itch.io - https://macyswenson.itch.io/cube-in-box
+* Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/13/clog-week-2-box-in-the-cube/
