@@ -32,3 +32,8 @@ Macy Swenson All Links
 * GitHub - https://github.com/mbswenson/Week-2-Physics/tree/master/help%20physics
 * Itch.io - https://macyswenson.itch.io/cube-in-box
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/13/clog-week-2-box-in-the-cube/
+
+Rohil Aniruth All Links
+* GitHub - https://github.com/RohilAniruth/HomeworkEtcWeek2
+* Itch.io - https://anirr579.itch.io/where-did-all-my-friends-go
+* Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/09/13/game-lab-unity-week-2-physics-work/
