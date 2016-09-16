@@ -57,3 +57,8 @@ Justin B. Kinard All Links
 * GitHub - https://github.com/thekinardist/Week-2
 * Itch.io - http://www.kinardist-media.com/interactive-experiences/
 * Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/09/11/run-to-dashie/
+
+Tanish Karmakar All Links
+* GitHub - https://github.com/tanishkarmakar/Week-second-Homework-for-Core-Lab-Objects-Game
+* Itch.io - https://tanishkarmakargmailcom.itch.io/selavytanish
+* Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/15/selavy-an-interactive-experience/
