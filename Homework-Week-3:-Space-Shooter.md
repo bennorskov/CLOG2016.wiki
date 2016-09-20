@@ -62,5 +62,11 @@ Marlise Chu
 
 Meric Onel All Links
 
-*Itch.io - https://mericonel.itch.io/wreck
-*Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/09/20/wreck-a-2d-space-survival/
+* Itch.io - https://mericonel.itch.io/wreck
+* Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/09/20/wreck-a-2d-space-survival/
+
+Kimberly Pena
+
+* Github - 
+* Itch.io - https://kimberlypena.itch.io/infinite-space-evader
+* Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/20/infinite-space-evader/
