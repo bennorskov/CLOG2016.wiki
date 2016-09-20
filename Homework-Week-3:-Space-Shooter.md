@@ -38,6 +38,9 @@ Tiffany Lee
 *Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/19/sad-alien/ 
 
 Yingting Yang
+
 *Github - https://github.com/yingtingyang/2D-shooter-game
+
 *Itch.io - https://yingting.itch.io/space-shooter
+
 *Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/20/clog-shooter-game/
