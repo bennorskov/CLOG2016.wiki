@@ -67,6 +67,6 @@ Meric Onel All Links
 
 Kimberly Pena
 
-* Github - 
+* Github - https://github.com/Kimxpe/CLOGWEEK03/tree/master/SpaceShooter
 * Itch.io - https://kimberlypena.itch.io/infinite-space-evader
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/20/infinite-space-evader/
