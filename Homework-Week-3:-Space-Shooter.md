@@ -16,6 +16,6 @@ Conor Behrens
 * Learning Portfolio - http://portfolio.newschool.edu/behrc454/2016/09/19/waffle-wave-cave/
 
 Jose Deschamps All Links
-* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io
+* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week3/Alfada
 * itch.io - https://jd-beard.itch.io/alfada
 * Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/
