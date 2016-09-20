@@ -19,3 +19,11 @@ Jose Deschamps All Links
 * GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week3/Alfada
 * itch.io - https://jd-beard.itch.io/alfada
 * Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/
+
+
+Rohil Aniruth All Links
+* GitHub - https://github.com/RohilAniruth/HomeworkEtcWeek3
+* Itch.io for Game: REGRET EVERYTHING - https://rohil.itch.io/regret-everything
+* Itch.io for Game: Mr.Knight Guy - https://rohil.itch.io/mr-knight-guy
+* Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/09/20/game-lab-unity-week-3-space-invader-the-knight-guy/
+
