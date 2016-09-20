@@ -27,3 +27,7 @@ Rohil Aniruth All Links
 * Itch.io for Game: Mr.Knight Guy - https://rohil.itch.io/mr-knight-guy
 * Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/09/20/game-lab-unity-week-3-space-invader-the-knight-guy/
 
+Macy Swenson All Links
+* Github - https://github.com/mbswenson/CLOG-Week-3/tree/master/CLOG%20Week%203
+* Itch.io - https://macyswenson.itch.io/radioactive-duck
+* Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/20/clog-week-3-radioactive-duck/
