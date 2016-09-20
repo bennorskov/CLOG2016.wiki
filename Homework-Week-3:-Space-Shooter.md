@@ -31,3 +31,8 @@ Macy Swenson All Links
 * Github - https://github.com/mbswenson/CLOG-Week-3/tree/master/CLOG%20Week%203
 * Itch.io - https://macyswenson.itch.io/radioactive-duck
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/20/clog-week-3-radioactive-duck/
+
+Tiffany Lee
+* Gitub - https://github.com/tiffanyvlee/Assignment_Week03
+* Itch.io - https://tiffanyvlee.itch.io/sadalien
+*Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/19/sad-alien/ 
