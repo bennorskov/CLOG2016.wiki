@@ -59,3 +59,7 @@ Marlise Chu
 * Github - https://github.com/marlisee/WeekThreeThursday
 * Itch.io - https://marlise.itch.io/a-zombie-game
 * Learning Portfolio - http://portfolio.newschool.edu/marlisee/2016/09/20/a-zombie-game/
+
+Meric Onel All Links
+
+Itch.io - https://mericonel.itch.io/wreck
