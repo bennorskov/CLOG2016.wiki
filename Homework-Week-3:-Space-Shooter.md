@@ -44,3 +44,11 @@ Yingting Yang
 *Itch.io - https://yingting.itch.io/space-shooter
 
 *Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/20/clog-shooter-game/
+
+Wilson Diaz
+
+*Github - 
+
+*Itch.io -https://wdiantigua.itch.io/space-shoot-thing
+
+*Learning Portfolio - 
