@@ -62,8 +62,9 @@ Marlise Chu
 
 Meric Onel All Links
 
+* GitHub - https://github.com/mericonel/Week4
 * Itch.io - https://mericonel.itch.io/wreck
-* Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/09/20/wreck-a-2d-space-survival/
+* Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/09/20/wreck-a-2d-space-survival/ 
 
 Kimberly Pena
 
