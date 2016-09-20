@@ -34,7 +34,7 @@ Macy Swenson All Links
 
 Tiffany Lee
 * Gitub - https://github.com/tiffanyvlee/Assignment_Week03
-* Itch.io - https://tiffanyvlee.itch.io/sadalien
+* Itch.io - https://tiffanyvlee.itch.io/sadalien 
 *Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/19/sad-alien/ 
 
 Yingting Yang
