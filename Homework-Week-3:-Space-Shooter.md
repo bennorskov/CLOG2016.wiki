@@ -71,3 +71,10 @@ Kimberly Pena
 * Github - https://github.com/Kimxpe/CLOGWEEK03/tree/master/SpaceShooter
 * Itch.io - https://kimberlypena.itch.io/infinite-space-evader
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/20/infinite-space-evader/
+
+
+Tanish Karmakar
+
+* Github - https://github.com/tanishkarmakar/week-3-homework-core-lab
+* Itch.io - https://kimberlypena.itch.io/infinite-space-evader
+* Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/20/validity-of-meaning/
