@@ -76,5 +76,5 @@ Kimberly Pena
 Tanish Karmakar
 
 * Github - https://github.com/tanishkarmakar/week-3-homework-core-lab
-* Itch.io - https://kimberlypena.itch.io/infinite-space-evader
+* Itch.io - https://tanishkarmakargmailcom.itch.io/validity-of-meaning
 * Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/20/validity-of-meaning/
