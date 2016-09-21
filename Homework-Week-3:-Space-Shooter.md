@@ -47,11 +47,12 @@ Yingting Yang
 
 Wilson Diaz
 
-*Github - 
+*Github - https://github.com/wdantigua/spaceShooter
 
 *Itch.io -https://wdiantigua.itch.io/space-shoot-thing
 
-*Learning Portfolio - 
+*Learning Portfolio - https://portfolio.newschool.edu/wilsondiaz/wp-admin/post.php?post=1169&action=edit
+
 
 
 Marlise Chu
