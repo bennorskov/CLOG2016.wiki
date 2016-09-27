@@ -46,7 +46,7 @@ Yingting Yang:
 * Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/27/maya-model-making-practice/
 
 Kimberly Pena
-* Github - 
+* Github - https://github.com/Kimxpe/CLOGWeek04/tree/master/ModelingWithMaya
 * Itch.io - https://kimberlypena.itch.io/ghosttown
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/27/ghost-town/
 
