@@ -21,3 +21,8 @@ Rohil Aniruth
 * GitHub - https://github.com/RohilAniruth/HomeworkEtcWeek4
 * Itch.io - https://rohil.itch.io/futuresci-fi-buildings-textures-
 * Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/09/27/game-lab-unity-week-4-building-buildings-making-textures-maya-101/
+
+Tiffany Lee
+* GitHub - https://github.com/tiffanyvlee/Assignment_Week04/tree/master/TreeVillage_01
+* Itch.io - https://tiffanyvlee.itch.io/tree-village
+* Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/27/tree-village/
