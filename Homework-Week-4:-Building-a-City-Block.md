@@ -39,3 +39,8 @@ Tanish Karmakar
 * GitHub -https://github.com/tanishkarmakar/week-4-core-studio
 * Itch.io - https://tanishkarmakargmailcom.itch.io/submerged-city-block
 * Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/27/submerged-city-block/
+
+Yingting Yang:
+* GitHub - https://github.com/yingtingyang/building
+* itch.io - https://yingting.itch.io/maya-modeling-practice
+* Learning Portfolio - http://portfolio.newschool.edu/yangy389
