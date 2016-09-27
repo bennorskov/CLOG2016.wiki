@@ -2,6 +2,6 @@
 
 Jose Deschamps Links:
 
-GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week4/ASmallTown
-itch.io - https://jd-beard.itch.io/a-small-town
-Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/
+* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week4/ASmallTown
+* itch.io - https://jd-beard.itch.io/a-small-town
+* Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/
