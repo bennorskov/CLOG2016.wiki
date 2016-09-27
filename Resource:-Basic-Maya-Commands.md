@@ -15,3 +15,8 @@
 
 ##Reversing Normals (when you can see through the wrong side of an object)
 * Select incorrect faces, then Mesh Display => Reverse
+
+##Before Exporting from Maya to Unity
+* Select the object (hold right mouse button => object, then click on object)
+* Modify => Freeze Transformations
+* Edit => Delete All by Type => History
