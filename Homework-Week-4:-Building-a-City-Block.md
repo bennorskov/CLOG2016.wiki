@@ -1,5 +1,12 @@
 ##Create one street in a city. Use at least 3 custom models with textures you create yourself. 
 
+
+Justin B. Kinard Links:
+
+* GitHub - https://github.com/thekinardist/Week4
+* itch.io - https://thekinardist.itch.io/model-making-practice
+* Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/09/27/model-making-practice/
+
 Jose Deschamps Links:
 
 * GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week4/ASmallTown
