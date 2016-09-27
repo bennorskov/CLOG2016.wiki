@@ -43,4 +43,4 @@ Tanish Karmakar
 Yingting Yang:
 * GitHub - https://github.com/yingtingyang/building
 * itch.io - https://yingting.itch.io/maya-modeling-practice
-* Learning Portfolio - http://portfolio.newschool.edu/yangy389
+* Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/27/maya-model-making-practice/
