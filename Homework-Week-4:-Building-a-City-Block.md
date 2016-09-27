@@ -44,3 +44,8 @@ Yingting Yang:
 * GitHub - https://github.com/yingtingyang/building
 * itch.io - https://yingting.itch.io/maya-modeling-practice
 * Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/27/maya-model-making-practice/
+
+Kimberly Pena
+* Github - 
+* Itch.io - https://kimberlypena.itch.io/ghosttown
+* Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/27/ghost-town/
