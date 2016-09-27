@@ -49,3 +49,8 @@ Kimberly Pena
 * Github - 
 * Itch.io - https://kimberlypena.itch.io/ghosttown
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/09/27/ghost-town/
+
+Marlise Chu
+* Github - https://github.com/marlisee/WeekFiveTuesday
+* Itch.io - https://marlise.itch.io/cityblock
+* Learning Portfolio - http://portfolio.newschool.edu/marlisee/2016/09/27/cityblock/
