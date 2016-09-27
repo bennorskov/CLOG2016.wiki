@@ -11,3 +11,8 @@ Conor Behrens
 * GitHub- https://github.com/Cdbehrens96/Bad-plane
 * Itch.io- https://conorbehrens.itch.io/the-boardwalk
 * Learning Portfolio- http://portfolio.newschool.edu/behrc454/2016/09/27/the-boardwalk/
+
+Macy Swenson
+* GitHub - https://github.com/mbswenson/CLOG-WEEK-4/tree/master/clog%20week%204
+* Itch.io - https://macyswenson.itch.io/knock-em-out
+* Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/27/clog-week-4-a-city-block/
