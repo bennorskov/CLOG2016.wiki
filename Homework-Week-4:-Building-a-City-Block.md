@@ -33,3 +33,9 @@ Tiffany Lee
 * GitHub - https://github.com/tiffanyvlee/Assignment_Week04/tree/master/TreeVillage_01
 * Itch.io - https://tiffanyvlee.itch.io/tree-village
 * Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/27/tree-village/
+
+
+Tanish Karmakar
+* GitHub -https://github.com/tanishkarmakar/week-4-core-studio
+* Itch.io - https://tanishkarmakargmailcom.itch.io/submerged-city-block
+* Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/27/submerged-city-block/
