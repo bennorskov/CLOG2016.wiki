@@ -16,3 +16,8 @@ Macy Swenson
 * GitHub - https://github.com/mbswenson/CLOG-WEEK-4/tree/master/clog%20week%204
 * Itch.io - https://macyswenson.itch.io/knock-em-out
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/09/27/clog-week-4-a-city-block/
+
+Rohil Aniruth 
+* GitHub - 
+* Itch.io - https://rohil.itch.io/futuresci-fi-buildings-textures-
+* Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/09/27/game-lab-unity-week-4-building-buildings-making-textures-maya-101/
