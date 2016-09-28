@@ -59,3 +59,8 @@ Meric Onel
 * Github - https://github.com/mericonel/Week4/tree/master/street
 * Itch.io - https://mericonel.itch.io/futuristic-city-of-meric
 * Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/09/27/futuristic-city-of-meric/
+
+Wilson Diaz
+* Github -https://github.com/wdantigua/wk4-maya-texture
+* Itch.io - 
+* Learning Portfolio - http://portfolio.newschool.edu/wilsondiaz/2016/09/28/city-block/
