@@ -45,6 +45,6 @@ Kim
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/10/04/meaningful-compliment-fishing/
 
 Marlise Chu 
-* GitHub - 
+* GitHub - https://github.com/marlisee/WeekFive
 * itch.io - https://marlise.itch.io/a-crane-game
 * Learning Portfolio - 
