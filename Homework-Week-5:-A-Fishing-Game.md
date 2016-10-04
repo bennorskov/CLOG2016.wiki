@@ -43,3 +43,8 @@ Kim
 * GitHub - https://github.com/Kimxpe/CLOG2016-Week05
 * itch.io - https://kimberlypena.itch.io/meaningful-compliment-fishing
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/10/04/meaningful-compliment-fishing/
+
+Marlise Chu 
+* GitHub - 
+* itch.io - https://marlise.itch.io/a-crane-game
+* Learning Portfolio - 
