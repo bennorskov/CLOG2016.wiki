@@ -11,3 +11,9 @@ Conor
 * Itch- https://conorbehrens.itch.io/fish-legends
 * Learning Portfolio- http://portfolio.newschool.edu/behrc454/2016/10/04/fish-legends/
 * https://github.com/Cdbehrens96/Fishing
+
+Jose Deschamps All Links
+
+* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week5/Demonio
+* itch.io - https://jd-beard.itch.io/demonio
+* Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/game-development/fishing-game-2d/
