@@ -17,3 +17,8 @@ Jose Deschamps All Links
 * GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week5/Demonio
 * itch.io - https://jd-beard.itch.io/demonio
 * Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/game-development/fishing-game-2d/
+
+Tiffany Lee
+* GitHub - https://github.com/tiffanyvlee/Assignment_Week05
+* itch.io - https://tiffanyvlee.itch.io/turtles-and-pink-balloon
+* Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/10/04/turtle-and-pink-balloon/?preview_id=321&preview_nonce=ebad24c0a1&preview=true
