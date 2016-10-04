@@ -28,3 +28,8 @@ Rohil Aniruth All Links
 * GitHub - https://github.com/RohilAniruth/HomeworkEtcWeek5
 * itch.io - https://rohil.itch.io/fishing-simulator-
 * Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/10/04/fishing-for-compliments/
+
+Macy Swenson
+* GitHub - https://github.com/mbswenson/CLOG-WEEK-5
+* itch.io - https://macyswenson.itch.io/itll-be-fine
+* Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/10/04/clog-week-5-itll-be-fine/
