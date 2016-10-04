@@ -37,3 +37,8 @@ Macy Swenson
 * GitHub - https://github.com/mbswenson/CLOG-WEEK-5
 * itch.io - https://macyswenson.itch.io/itll-be-fine
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/10/04/clog-week-5-itll-be-fine/
+
+Kim
+* GitHub - https://github.com/Kimxpe/CLOG2016-Week05
+* itch.io - https://kimberlypena.itch.io/meaningful-compliment-fishing
+* Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/10/04/meaningful-compliment-fishing/
