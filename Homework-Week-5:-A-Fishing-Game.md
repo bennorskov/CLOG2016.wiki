@@ -6,6 +6,7 @@ Itch - https://thekinardist.itch.io/ethan-drowns
 Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/10/04/ethan-drowns/
 
 Meric Onel
+* Github - https://github.com/mericonel/Week5
 * Itch.io - https://mericonel.itch.io/magbaitthegame
 * Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/10/03/magbait/
 
