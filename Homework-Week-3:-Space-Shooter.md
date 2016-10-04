@@ -3,8 +3,9 @@
 _Edit this and place a link to your project below!_
 
 Justin Kinard
-
+Itch - https://thekinardist.itch.io/prinnyxshooter-test
 Github -https://github.com/thekinardist/Week3/tree/master/RoboBoyxPrinny
+Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/10/04/space-shooter-trial-prinnyxshooter/
 
 
 Conor Behrens
