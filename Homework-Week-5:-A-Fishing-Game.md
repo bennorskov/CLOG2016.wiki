@@ -6,3 +6,8 @@ Meric Onel
 
 
 Justin - https://github.com/thekinardist/LabWeek5
+
+Conor
+* Itch- https://conorbehrens.itch.io/fish-legends
+* Learning Portfolio- http://portfolio.newschool.edu/behrc454/2016/10/04/fish-legends/
+* https://github.com/Cdbehrens96/Fishing
