@@ -1,9 +1,10 @@
 ##Create a Fishing Game. Requirements are a "lure," a "fish," and a way to "catch" the "fish." Please interpret these terms as you see fit.
 
 
-Justin - https://github.com/thekinardist/LabWeek5
-Itch - https://thekinardist.itch.io/ethan-drowns
-Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/10/04/ethan-drowns/
+Justin
+* GitHub - https://github.com/thekinardist/LabWeek5
+* Itch - https://thekinardist.itch.io/ethan-drowns
+* Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/10/04/ethan-drowns/
 
 Meric Onel
 * Github - https://github.com/mericonel/Week5
