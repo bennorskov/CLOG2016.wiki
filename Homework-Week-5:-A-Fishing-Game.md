@@ -48,3 +48,8 @@ Marlise Chu
 * GitHub - https://github.com/marlisee/WeekFive
 * itch.io - https://marlise.itch.io/a-crane-game
 * Learning Portfolio - 
+
+Yingting Yang
+* Github- https://github.com/yingtingyang/fishing-game
+* itch.io - https://yingting.itch.io/homework-thuesday-oct-4th
+* Learning Portfolio- https://portfolio.newschool.edu/yangy389/wp-admin/index.php?page=msreader.php
