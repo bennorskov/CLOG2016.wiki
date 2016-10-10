@@ -53,3 +53,9 @@ Yingting Yang
 * Github- https://github.com/yingtingyang/fishing-game
 * itch.io - https://yingting.itch.io/homework-thuesday-oct-4th
 * Learning Portfolio- 	http://portfolio.newschool.edu/yangy389
+
+
+Tanish Karmakar
+* Github- https://github.com/tanishkarmakar/week_05_fishing_game
+* itch.io - https://tanishkarmakargmailcom.itch.io/the-depths-of-mediocrity
+* Learning Portfolio- http://portfolio.newschool.edu/tanishkarmakar/2016/10/09/the-depths-of-mediocrity/
