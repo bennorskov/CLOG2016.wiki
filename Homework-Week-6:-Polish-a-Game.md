@@ -42,3 +42,8 @@ GitHub - https://github.com/tanishkarmakar/Week-second-Homework-for-Core-Lab-Obj
 Itch.io - https://tanishkarmakargmailcom.itch.io/selavytanish
 
 Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/15/selavy-an-interactive-experience/
+
+Tiffany Lee
+* GitHub - https://github.com/tiffanyvlee/Assignment_Week06
+* itch.io - https://tiffanyvlee.itch.io/sad-alien-v2
+* Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/19/sad-alien/
