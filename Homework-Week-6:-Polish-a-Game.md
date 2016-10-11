@@ -10,3 +10,11 @@ Kim Pena
 * Itch.io -
 * GitHub - 
 * Learning Portfolio - 
+
+Jose Deschamps All Links
+
+* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week3/Alfada
+* itch.io - https://jd-beard.itch.io/alfada
+* Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/game-development/2d-space-shooter/
+* The polish version has to be downloaded from itch.io. The database system I created doesn't work for the WEBGL version of the game.
+
