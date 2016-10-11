@@ -2,7 +2,13 @@
 
 Justin B. Kinard: 
 
-[GitHub](https://github.com/thekinardist/CLOG2016/tree/master/Week%206)[Itch](https://thekinardist.itch.io/into-the-void[Learning Portfolio ](http://portfolio.newschool.edu/kinaj074/)[Old Version](https://github.com/thekinardist/CLOG2016/tree/master/Week%201)
+[GitHub](https://github.com/thekinardist/CLOG2016/tree/master/Week%206)
+
+[Itch](https://thekinardist.itch.io/into-the-void
+
+[Learning Portfolio ](http://portfolio.newschool.edu/kinaj074/)
+
+[Old Version](https://github.com/thekinardist/CLOG2016/tree/master/Week%201)
 
 Rohil Aniruth All Links: 
 * Regret Everything Polished - https://rohil.itch.io/regret-everything-fixed
