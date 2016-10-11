@@ -7,9 +7,9 @@ Rohil Aniruth All Links:
 * Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/10/11/week-6-unity-game-polish/
 
 Kim Pena
-* Itch.io -
-* GitHub - 
-* Learning Portfolio - 
+* GitHub -
+* itch.io - https://kimberlypena.itch.io/in-her-eyes
+* Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/10/11/in-her-eyes-polished/
 
 Jose Deschamps All Links
 
@@ -17,4 +17,3 @@ Jose Deschamps All Links
 * itch.io - https://jd-beard.itch.io/alfada
 * Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/game-development/2d-space-shooter/
 * The polish version has to be downloaded from itch.io. The database system I created doesn't work for the WEBGL version of the game.
-
