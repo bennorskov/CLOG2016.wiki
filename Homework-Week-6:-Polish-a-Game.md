@@ -7,7 +7,7 @@ Rohil Aniruth All Links:
 * Learning Portfolio - http://portfolio.newschool.edu/rohilaniruth/2016/10/11/week-6-unity-game-polish/
 
 Kim Pena
-* GitHub -
+* GitHub - https://github.com/Kimxpe/CLOGSWeek06
 * itch.io - https://kimberlypena.itch.io/in-her-eyes (Download Version is much prettier)
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/10/11/in-her-eyes-polished/
 
