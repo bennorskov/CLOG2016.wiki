@@ -38,5 +38,7 @@ Meric Onel
 Tanish Karmakar All Links
 
 GitHub - https://github.com/tanishkarmakar/Week-second-Homework-for-Core-Lab-Objects-Game
+
 Itch.io - https://tanishkarmakargmailcom.itch.io/selavytanish
+
 Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/15/selavy-an-interactive-experience/
