@@ -27,3 +27,9 @@ Jose Deschamps All Links
 * itch.io - https://jd-beard.itch.io/alfada
 * Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/game-development/2d-space-shooter/
 * The polish version has to be downloaded from itch.io. The database system I created doesn't work for the WEBGL version of the game.
+
+Meric Onel
+
+* GitHub - https://github.com/mericonel/Week5
+* itch.io - https://mericonel.itch.io/magbait-20
+* Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/10/11/magbait-2-0/
