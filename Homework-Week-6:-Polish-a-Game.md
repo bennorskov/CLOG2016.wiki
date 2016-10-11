@@ -8,7 +8,7 @@ Rohil Aniruth All Links:
 
 Kim Pena
 * GitHub -
-* itch.io - https://kimberlypena.itch.io/in-her-eyes
+* itch.io - https://kimberlypena.itch.io/in-her-eyes (Download Version is much prettier)
 * Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/10/11/in-her-eyes-polished/
 
 Jose Deschamps All Links
