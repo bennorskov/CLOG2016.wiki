@@ -4,7 +4,7 @@ Justin B. Kinard:
 
 [GitHub](https://github.com/thekinardist/CLOG2016/tree/master/Week%206)
 
-[Itch](https://thekinardist.itch.io/into-the-void
+[Itch](https://thekinardist.itch.io/into-the-void)
 
 [Learning Portfolio ](http://portfolio.newschool.edu/kinaj074/)
 
