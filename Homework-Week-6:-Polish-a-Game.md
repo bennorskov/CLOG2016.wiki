@@ -2,6 +2,6 @@
 
 Rohil Aniruth All Links: 
 Regret Everything Polished: https://rohil.itch.io/regret-everything-fixed
-Regret Everything Previous Version: https://rohil.itch.io/regret-everything
-GitHub: https://github.com/RohilAniruth/HomeworkEtcWeek6
+Regret Everything Previous Version: https://rohil.itch.io/regret-everything 
+GitHub: https://github.com/RohilAniruth/HomeworkEtcWeek6 
 Learning Portfolio: http://portfolio.newschool.edu/rohilaniruth/2016/10/11/week-6-unity-game-polish/
