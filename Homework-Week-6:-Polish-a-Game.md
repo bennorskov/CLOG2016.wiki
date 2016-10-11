@@ -33,3 +33,10 @@ Meric Onel
 * GitHub - https://github.com/mericonel/Week5
 * itch.io - https://mericonel.itch.io/magbait-20
 * Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/10/11/magbait-2-0/
+
+
+Tanish Karmakar All Links
+
+GitHub - https://github.com/tanishkarmakar/Week-second-Homework-for-Core-Lab-Objects-Game
+Itch.io - https://tanishkarmakargmailcom.itch.io/selavytanish
+Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/15/selavy-an-interactive-experience/
