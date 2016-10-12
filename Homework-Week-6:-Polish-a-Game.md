@@ -47,3 +47,8 @@ Tiffany Lee
 * GitHub - https://github.com/tiffanyvlee/Assignment_Week06
 * itch.io - https://tiffanyvlee.itch.io/sad-alien-v2
 * Learning Portfolio - http://portfolio.newschool.edu/tiffanylee/2016/09/19/sad-alien/
+
+Marlise Chu: 
+Gihub - https://github.com/marlisee/Polish-a-game
+Itch.io - https://marlise.itch.io/updated-zombies
+LP - http://portfolio.newschool.edu/marlisee/2016/10/12/updated-zombie-game/
