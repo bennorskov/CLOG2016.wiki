@@ -62,3 +62,8 @@ Macy Swenson
 * Github - https://github.com/mbswenson/CLOG-Week-3/tree/master/CLOG%20Week%203 
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/10/13/clog-week-6-radioactive-duck-reloaded/
 * itch.io - https://macyswenson.itch.io/radioactive-duck-reloaded
+
+Yingting Yang
+* GitHub - https://github.com/yingtingyang/SalmonCatch
+* itch.io - https://yingting.itch.io/bear-with-no-salmon
+* Learning Portfolio - http://portfolio.newschool.edu/yangy389
