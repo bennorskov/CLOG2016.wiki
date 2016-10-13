@@ -52,3 +52,8 @@ Marlise Chu:
 * Gihub - https://github.com/marlisee/Polish-a-game
 * Itch.io - https://marlise.itch.io/updated-zombies
 * LP - http://portfolio.newschool.edu/marlisee/2016/10/12/updated-zombie-game/
+
+Conor Behrens
+* Itch- https://conorbehrens.itch.io/fish-legends
+* Learning Portfolio- http://portfolio.newschool.edu/behrc454/2016/10/04/fish-legends/
+* GitHub- https://github.com/Cdbehrens96/Fishing
