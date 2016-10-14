@@ -19,3 +19,8 @@ Conor Behrens All Links
 * GitHub - https://github.com/Cdbehrens96/First-Game-Tutorial/
 * itch.io - https://conorbehrens.itch.io/help-me-move-jerk
 * Learning Portfolio - http://portfolio.newschool.edu/behrc454/2016/09/13/help-me-move-jerk/
+
+Meric Onel All Links
+* GitHub - https://github.com/mericonel/Week1
+* Itch.io - https://mericonel.itch.io/earthquake-island
+* Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/10/14/earthquake-island-first-unity-project/
