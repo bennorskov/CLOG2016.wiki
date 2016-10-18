@@ -60,3 +60,7 @@ Tanish Karmakar
 * Github- https://github.com/tanishkarmakar/week_05_fishing_game
 * itch.io - https://tanishkarmakargmailcom.itch.io/the-depths-of-mediocrity
 * Learning Portfolio- http://portfolio.newschool.edu/tanishkarmakar/2016/10/09/the-depths-of-mediocrity/
+
+Jimin Chung
+* Itch.io - https://krasniymetall.itch.io/fishing
+* Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-5-a-fishing-game/
