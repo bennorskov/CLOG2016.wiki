@@ -6,7 +6,7 @@ When working on your own repo, it's easy to not mess it up. When working with ot
 
 ####Do Work
 1. Make Changes and Save
-2. Commit your Changes (Don't push! Only Commit!)
+2. Commit your Changes **(Don't push! Only Commit!)**
 
 ####Pull Down Any Other Changes
 1. Pull other’s changes
