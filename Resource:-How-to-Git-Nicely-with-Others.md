@@ -1,12 +1,12 @@
 When working on your own repo, it's easy to not mess it up. When working with others, it's more difficult as you have to account for other people's work as well. 
 ###Remember! In Unity, You can't work on the same scene as someone; they don't play nicely together. 
 
-####Before You Start Working:
+####Before You Open Unity (or application you're working in):
 1. Pull other changes
 
 ####Do Work
 1. Make Changes and Save
-2. Commit your Changes
+2. Commit your Changes (Don't push! Only Commit!)
 
 ####Pull Down Any Other Changes
 1. Pull other’s changes
