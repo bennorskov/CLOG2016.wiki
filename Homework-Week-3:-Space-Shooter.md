@@ -80,3 +80,7 @@ Tanish Karmakar
 * Github - https://github.com/tanishkarmakar/week-3-homework-core-lab
 * Itch.io - https://tanishkarmakargmailcom.itch.io/validity-of-meaning
 * Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/20/validity-of-meaning/
+
+Jimin Chung
+* Itch.io - https://krasniymetall.itch.io/space-shooter
+* Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-3-space-shooter/
