@@ -9,3 +9,8 @@ Marlise Chu
 * Itch.io - https://marlise.itch.io/up-2-u
 * Github - https://github.com/marlisee/Week-Seven
 * LP - http://portfolio.newschool.edu/marlisee/2016/10/18/up-2-u/
+
+Conor Behrens
+* Itch- https://conorbehrens.itch.io/underwater-waffle-wave
+* Learning Portfolio- http://portfolio.newschool.edu/behrc454/2016/10/18/underwater-waffle-wave/
+* GitHub- https://github.com/Cdbehrens96/Raycast_spherecast_etc
