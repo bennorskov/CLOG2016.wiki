@@ -4,3 +4,8 @@ Macy Swenson
 * itch.io - https://macyswenson.itch.io/in-honor-of-madotsuki (the webgl build kept crashing so it's downloadable and only on OSX, sorry :( )
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/10/18/clog-week-7-first-person/
 * GitHub - https://github.com/mbswenson/CLOG-WEEK-6
+
+Marlise Chu
+* Itch.io - https://marlise.itch.io/up-2-u
+* Github - https://github.com/marlisee/Week-Seven
+* LP - http://portfolio.newschool.edu/marlisee/2016/10/18/up-2-u/
