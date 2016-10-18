@@ -82,5 +82,5 @@ Tanish Karmakar
 * Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/09/20/validity-of-meaning/
 
 Jimin Chung
-* Itch.io - https://krasniymetall.itch.io/space-shooter
+* Itch.io - https://krasniymetall.itch.io/space-shooter | https://krasniymetall.itch.io/physics-test
 * Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-3-space-shooter/
