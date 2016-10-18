@@ -29,3 +29,6 @@ Tanish Karmakar
 * GitHub - https://github.com/tanishkarmakar/Week-07-Core-Lab-Homework
 * itch.io - https://tanishkarmakargmailcom.itch.io/come-out
 * Learning Portfolio - http://portfolio.newschool.edu/tanishkarmakar/2016/10/18/come-out-a-first-person-puzzle/
+
+Meric Onel
+* Itch.io - https://mericonel.itch.io/fly-10
