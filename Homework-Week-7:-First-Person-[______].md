@@ -1,5 +1,10 @@
 ##Create a first person game that examines and questions the nature of the FPS genre. Why do we have to shoot things all the time?
 
+
+Justin Kinard
+
+*[https://thekinardist.itch.io/stop-shooting](https://thekinardist.itch.io/stop-shooting)
+
 Macy Swenson
 * itch.io - https://macyswenson.itch.io/in-honor-of-madotsuki (the webgl build kept crashing so it's downloadable and only on OSX, sorry :( )
 * Learning Portfolio - http://portfolio.newschool.edu/swenm258/2016/10/18/clog-week-7-first-person/
