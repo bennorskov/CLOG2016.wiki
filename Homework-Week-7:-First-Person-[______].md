@@ -14,3 +14,8 @@ Conor Behrens
 * Itch- https://conorbehrens.itch.io/underwater-waffle-wave
 * Learning Portfolio- http://portfolio.newschool.edu/behrc454/2016/10/18/underwater-waffle-wave/
 * GitHub- https://github.com/Cdbehrens96/Raycast_spherecast_etc
+
+Rohil Aniruth
+* Itch - https://rohil.itch.io/decfkr
+* Git - https://github.com/RohilAniruth/HomeworkEtcWeek7
+* LP - http://portfolio.newschool.edu/rohilaniruth/2016/10/18/declutterfcker/
