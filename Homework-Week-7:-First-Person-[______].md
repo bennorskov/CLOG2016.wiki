@@ -19,3 +19,8 @@ Rohil Aniruth
 * Itch - https://rohil.itch.io/decfkr
 * Git - https://github.com/RohilAniruth/HomeworkEtcWeek7
 * LP - http://portfolio.newschool.edu/rohilaniruth/2016/10/18/declutterfcker/
+
+Jose Deschamps
+* GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io/tree/master/Code1-Lab/Week6/TrumpHateFacts
+* itch.io - hhttps://jd-beard.itch.io/trumphatefacts
+* Learning Portfolio - https://portfolio.newschool.edu/josedeschamps/game-development/3rd-person-shooter/
