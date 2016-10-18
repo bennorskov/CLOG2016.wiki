@@ -24,3 +24,7 @@ Meric Onel All Links
 * GitHub - https://github.com/mericonel/Week1
 * Itch.io - https://mericonel.itch.io/earthquake-island
 * Learning Portfolio - http://portfolio.newschool.edu/onelm881/2016/10/14/earthquake-island-first-unity-project/
+
+Jimin Chung
+*Itch.io - https://krasniymetall.itch.io/poetic-landscape
+*Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-1-poetic-landscape/
