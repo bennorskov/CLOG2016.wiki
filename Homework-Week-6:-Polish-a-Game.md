@@ -67,3 +67,7 @@ Yingting Yang
 * GitHub - https://github.com/yingtingyang/SalmonCatch
 * itch.io - https://yingting.itch.io/bear-with-no-salmon
 * Learning Portfolio - http://portfolio.newschool.edu/yangy389
+
+Jimin Chung
+* Itch.io - https://krasniymetall.itch.io/trapdoor-grinder
+* Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-6-polish-a-game/
