@@ -37,3 +37,8 @@ Tanish Karmakar
 
 Meric Onel
 * Itch.io - https://mericonel.itch.io/fly-10
+
+Macy Swenson
+* itch.io -https://yingting.itch.io/find-the-spy
+* Learning Portfolio - http://portfolio.newschool.edu/yangy389/
+* GitHub -https://github.com/yingtingyang/firstpersonshooter
