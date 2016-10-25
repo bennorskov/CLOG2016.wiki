@@ -3,10 +3,9 @@
 _Edit this and place a link to your project below!_
 
 Justin Kinard
-Itch - https://thekinardist.itch.io/prinnyxshooter-test
-Github -https://github.com/thekinardist/Week3/tree/master/RoboBoyxPrinny
-Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/10/04/space-shooter-trial-prinnyxshooter/
-
+* Itch - https://thekinardist.itch.io/prinnyxshooter-test
+* Github -https://github.com/thekinardist/Week3/tree/master/RoboBoyxPrinny
+* Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/10/04/space-shooter-trial-prinnyxshooter/
 
 Conor Behrens
 
@@ -40,20 +39,19 @@ Tiffany Lee
 
 Yingting Yang
 
-*Github - https://github.com/yingtingyang/2D-shooter-game
+* Github - https://github.com/yingtingyang/2D-shooter-game
 
-*Itch.io - https://yingting.itch.io/space-shooter
+* Itch.io - https://yingting.itch.io/space-shooter
 
-*Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/20/clog-shooter-game/
+* Learning Portfolio - http://portfolio.newschool.edu/yangy389/2016/09/20/clog-shooter-game/
 
 Wilson Diaz
 
-*Github - https://github.com/wdantigua/spaceShooter
+* Github - https://github.com/wdantigua/spaceShooter
 
-*Itch.io -https://wdiantigua.itch.io/space-shoot-thing
+* Itch.io -https://wdiantigua.itch.io/space-shoot-thing
 
-*Learning Portfolio - https://portfolio.newschool.edu/wilsondiaz/wp-admin/post.php?post=1169&action=edit
-
+* Learning Portfolio - https://portfolio.newschool.edu/wilsondiaz/wp-admin/post.php?post=1169&action=edit
 
 
 Marlise Chu
