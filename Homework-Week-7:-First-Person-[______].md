@@ -3,7 +3,7 @@
 
 Justin Kinard
 
-*[https://thekinardist.itch.io/stop-shooting](https://thekinardist.itch.io/stop-shooting)
+* [https://thekinardist.itch.io/stop-shooting](https://thekinardist.itch.io/stop-shooting)
 
 Macy Swenson
 * itch.io - https://macyswenson.itch.io/in-honor-of-madotsuki (the webgl build kept crashing so it's downloadable and only on OSX, sorry :( )
