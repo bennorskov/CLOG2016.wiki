@@ -18,3 +18,8 @@ https://github.com/tiffanyvlee/OneLifeToLive  (final commits in this fork due to
 * Group Members: Wilson Diaz, Kimberly Pena, Isaiah Wang
 * Repo: https://github.com/Kimxpe/OneButtonKaboom_CLOG
 * Playable Build: 
+
+**TRIO**
+* Group Members: Marlise Chu, Meric Onel, Jimin Chung
+* Repository: https://github.com/mericonel/1dGame
+* Playable Build + Download: https://mericonel.itch.io/trio
