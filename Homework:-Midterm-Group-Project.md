@@ -15,6 +15,6 @@ https://github.com/tiffanyvlee/OneLifeToLive  (final commits in this fork due to
 * Playable Build: https://tiffanyvlee.itch.io/curiosity-kills
 
 **Dark**
-* Group Members: Wilson Antigua, Kimberly Pena, Isaiah Wang
+* Group Members: Wilson Diaz, Kimberly Pena, Isaiah Wang
 * Repo: https://github.com/Kimxpe/OneButtonKaboom_CLOG
 * Playable Build: 
