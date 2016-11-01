@@ -5,7 +5,7 @@
 * Title: OnlyoneKenobi
 * Group Member: Jose Deschamps, Conor Behrens, Rohil Aniruth, Tanish Karmaker.
 * Repo Link : https://github.com/JD-Beard/PROJECTOnlyOneKenobi
-* Playable Build Link:
+* Playable Build Link: https://jd-beard.itch.io/onlyonekenobi
 
 
 **Curiosity Kills**
