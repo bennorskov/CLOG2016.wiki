@@ -7,7 +7,8 @@
 * Repo Link : https://github.com/JD-Beard/PROJECTOnlyOneKenobi
 * Playable Build Link:
 
-* Title: Curiosity Kills
+
+Curiosity Kills
 * Group Members: Justin Kinard, Tiffany Lee, Macy Swenson, Yingting Yang
 * Repo: https://github.com/thekinardist/OneLifeToLive  (original)
         https://github.com/tiffanyvlee/OneLifeToLive  (final commits in this fork due to difficulties with GitHub)
