@@ -12,4 +12,4 @@
 * Group Members: Justin Kinard, Tiffany Lee, Macy Swenson, Yingting Yang
 * Repo: https://github.com/thekinardist/OneLifeToLive  (original)                        
 https://github.com/tiffanyvlee/OneLifeToLive  (final commits in this fork due to difficulties with GitHub)
-* Playable Build: 
+* Playable Build: https://tiffanyvlee.itch.io/curiosity-kills
