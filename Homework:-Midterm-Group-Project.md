@@ -3,7 +3,7 @@
 
 **Team DaBoyzGame**
 * Title: OnlyoneKenobi
-* Group Member: Jose Deschamps, Conor Behrens, Rohil Aniruth, Tanish Karmaker.
+* Group Member: Jose Deschamps, Conor Behrens, Rohil Aniruth, Tanish Karmakar.
 * Repo Link : https://github.com/JD-Beard/PROJECTOnlyOneKenobi
 * Playable Build Link: https://jd-beard.itch.io/onlyonekenobi
 
