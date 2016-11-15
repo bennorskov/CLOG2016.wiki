@@ -2,6 +2,5 @@
 ## No Learning Portfolio Link
 
  Wilson, Jimin, Yingting
- # Itch.io -https://yingting.itch.io/gamejam-alpha-version-
- 
-# github - https://github.com/wdantigua/FinalGame
+ ## Itch.io -https://yingting.itch.io/gamejam-alpha-version-
+ ## github - https://github.com/wdantigua/FinalGame
