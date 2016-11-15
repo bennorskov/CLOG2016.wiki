@@ -6,3 +6,7 @@
  ## Itch.io -https://yingting.itch.io/gamejam-alpha-version-
 
  ## github - https://github.com/wdantigua/FinalGame
+
+Marlise, Macy, Justin 
+* Itch.io - https://marlise.itch.io/game-jam-weekend
+* Github - https://github.com/thekinardist/FinalGameProject
