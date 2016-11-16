@@ -12,8 +12,6 @@ Marlise, Macy, Justin
 * Github - https://github.com/thekinardist/FinalGameProject
 
 Jose, Tiffany, Isaiah
+* (Need an Xbox360 Controller to play)- https://github.com/JD-Beard/Project_Wasabi/blob/master/Project/Wasabi/FinalGameBuild/Aura_GameBuild_Windows.zip
 
-(Need an Xbox360 Controller to play)
-* https://github.com/JD-Beard/Project_Wasabi/blob/master/Project/Wasabi/FinalGameBuild/Aura_GameBuild_Windows.zip
-
-* https://github.com/JD-Beard/Project_Wasabi
+*Github- https://github.com/JD-Beard/Project_Wasabi
