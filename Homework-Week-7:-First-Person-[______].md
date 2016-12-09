@@ -42,3 +42,8 @@ Yingting Yang
 * itch.io -https://yingting.itch.io/find-the-spy
 * Learning Portfolio - http://portfolio.newschool.edu/yangy389/
 * GitHub -https://github.com/yingtingyang/firstpersonshooter
+
+Kimberly Pena
+* itch.io - https://kimberlypena.itch.io/modern-interior-exploration
+* Learning Portfolio - http://portfolio.newschool.edu/kimberlypena/2016/12/09/modern-space-exploration/
+* Github - https://github.com/Kimxpe/First-Person
