@@ -82,3 +82,8 @@ Tanish Karmakar
 Jimin Chung
 * Itch.io - https://krasniymetall.itch.io/space-shooter 
 * Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-3-space-shooter/
+
+
+Isaiah Wang
+* WebGL - http://localhost:58190/
+* LP - http://portfolio.newschool.edu/isaiahwang/2016/12/15/space-shooter/
