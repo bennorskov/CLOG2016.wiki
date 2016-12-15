@@ -66,3 +66,7 @@ Tanish Karmakar All Links
 Jimin Chung
 * Itch.io - https://krasniymetall.itch.io/simple-trapdoor | https://krasniymetall.itch.io/physics-test
 * Learning Portfolio - http://portfolio.newschool.edu/jiminchung/2016/10/18/week-2-physics-switches/
+
+Isaiah Wang
+* WebGL - http://localhost:58086/
+* Learning portfolio - http://portfolio.newschool.edu/isaiahwang/2016/12/15/physics-game-week-2/
