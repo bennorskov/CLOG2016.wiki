@@ -1,4 +1,4 @@
 ## Put a link to your game jam game and repo with your group members' names
 
 Group: **Marlise, Macy, Justin **
-[College Is Fun](https://github.com/thekinardist/FinalGameProject)
+[College Is Fun](https://github.com/thekinardist/FinalGameProject/tree/master/Friday)
