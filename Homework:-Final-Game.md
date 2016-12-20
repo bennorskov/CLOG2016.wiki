@@ -26,3 +26,7 @@ Aura (Jose Deschamps, Tiffany Lee, Isaiah)
 If You Told Me To (Kim)
 * Itch.io build - https://kimberlypena.itch.io/if-you-told-me-to 
 * Github - https://github.com/Kimxpe/IfYouToldMeTo
+
+Wind Runners (Jimin, Wilson, Yingting)
+* Github - https://github.com/yingtingyang/final-game-clogs
+* Itch.io - https://krasniymetall.itch.io/windrunners (got an error - shows game over screen immediately)
