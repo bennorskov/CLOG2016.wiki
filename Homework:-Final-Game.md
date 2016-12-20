@@ -2,6 +2,7 @@
 
 Group: **Marlise, Macy, Justin **
 [College Is Fun](https://github.com/thekinardist/FinalGameProject/tree/master/Friday)
+on [Itch.io](https://marlise.itch.io/college-is-fun)
 
 The Lonely Warrior **(Meric)**
 [LIGHT YEAR](https://mericonel.itch.io/lightyear)
