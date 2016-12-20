@@ -7,3 +7,6 @@ The Lonely Warrior **(Meric)**
 [LIGHT YEAR](https://mericonel.itch.io/lightyear)
 https://github.com/mericonel/LightYear
 (Use a controller!)
+
+Tiger Death Machine (Conor and Rohil)
+https://github.com/Cdbehrens96/TigerDeathMachine
