@@ -2,6 +2,9 @@
 
 Edit this and place a link to your project below!
 
+Justin Kinard 
+itch.io - https://thekinardist.itch.io/into-the-void
+
 Jose Deschamps All Links
 * GitHub - https://github.com/JD-Beard/JD-Beard.NewSchool.Unity.github.io
 * itch.io - https://jd-beard.itch.io/
