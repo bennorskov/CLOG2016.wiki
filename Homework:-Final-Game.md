@@ -19,6 +19,6 @@ Link to GitHub - https://github.com/tanishkarmakar/The-Final-Project-for-Core-St
 Downloadable Build on itch.io - https://tanishkarmakargmailcom.itch.io/the-reverie-of-being
 
 Aura (Jose Deschamps, Tiffany Lee, Isaiah)
-Link to Github - https://github.com/JD-Beard/Project_Wasabi
-Downloadable Build On My GitHub - https://github.com/JD-Beard/Project_Wasabi/tree/master/Project/Wasabi/FinalGameBuild
-The Build only runs on Windows. Sorry :(
+* Link to Github - https://github.com/JD-Beard/Project_Wasabi
+* Downloadable Build On My GitHub - https://github.com/JD-Beard/Project_Wasabi/tree/master/Project/Wasabi/FinalGameBuild
+* The Build only runs on Windows. Sorry :(
