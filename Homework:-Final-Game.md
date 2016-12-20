@@ -22,3 +22,7 @@ Aura (Jose Deschamps, Tiffany Lee, Isaiah)
 * Link to Github - https://github.com/JD-Beard/Project_Wasabi
 * Downloadable Build On My GitHub - https://github.com/JD-Beard/Project_Wasabi/tree/master/Project/Wasabi/FinalGameBuild
 * The Build only runs on Windows. Sorry :(
+
+If You Told Me To (Kim)
+* Itch.io build - https://kimberlypena.itch.io/if-you-told-me-to 
+* Github - https://github.com/Kimxpe/IfYouToldMeTo
