@@ -10,3 +10,7 @@ https://github.com/mericonel/LightYear
 
 Tiger Death Machine (Conor and Rohil)
 https://github.com/Cdbehrens96/TigerDeathMachine
+
+The Reverie of Being (Tanish Karmakar)
+Link to GitHub - https://github.com/tanishkarmakar/The-Final-Project-for-Core-Studio-and-Lab
+Downloadable Build on itch.io - https://tanishkarmakargmailcom.itch.io/the-reverie-of-being
