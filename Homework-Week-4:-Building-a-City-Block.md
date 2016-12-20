@@ -3,7 +3,6 @@
 
 Justin B. Kinard Links:
 
-* GitHub - https://github.com/thekinardist/Week4
 * itch.io - https://thekinardist.itch.io/model-making-practice
 * Learning Portfolio - http://portfolio.newschool.edu/kinaj074/2016/09/27/model-making-practice/
 
