@@ -29,4 +29,4 @@ If You Told Me To (Kim)
 
 Wind Runners (Jimin, Wilson, Yingting)
 * Github - https://github.com/yingtingyang/final-game-clogs
-* Itch.io - https://krasniymetall.itch.io/windrunners (got an error - shows game over screen immediately)
+* Itch.io - https://krasniymetall.itch.io/windrunners
