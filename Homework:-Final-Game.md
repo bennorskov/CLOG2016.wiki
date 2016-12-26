@@ -4,10 +4,10 @@ Group: **Marlise, Macy, Justin **
 * [College Is Fun](https://github.com/thekinardist/FinalGameProject/tree/master/Friday)
 * on [Itch.io](https://marlise.itch.io/college-is-fun)
 
-The Lonely Warrior **(Meric)**
+Light Year **(Lonely Warrior Meric)**
 * [LIGHT YEAR](https://mericonel.itch.io/lightyear)
 * https://github.com/mericonel/LightYear
-(Use a controller!)
+(Controller is more fun!)
 
 Tiger Death Machine **(Rohil & Conor DreamTeam30k)** #RespectPopsicles
 * DOWNLOAD GAME - https://rohil.itch.io/tiger-death-machine-games-lab-
